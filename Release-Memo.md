@@ -11,3 +11,4 @@ This procedure applies to both v1.x and v2.x, only difference in branch names fo
 1. Merge PR (no-squash)
 1. Wait till azure pipelines build and upload nuget package. If nuget publishing failed, fix issue and start azure pipelines manually from Azure
 1. Update versions (items 1 and 2 in this list) to next minor version
+1. Create release with tag in release branch
