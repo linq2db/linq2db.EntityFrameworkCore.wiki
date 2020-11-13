@@ -2,7 +2,7 @@
 
 This procedure applies to all versions, only difference in branch names for source and release:
 - v1(for EF.Core 2): `version1` / `release.1`
-- v3(for EF.Core 3): `version2` / `release.3`
+- v3(for EF.Core 3): `version3` / `release.3`
 - v5(for EF.Core 5): `master` / `release`
 
 1. Check and update if needed release version in `azure-pipelines.yml` : `assemblyVersion` and `nugetVersion` variables
