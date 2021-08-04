@@ -4,6 +4,7 @@ This procedure applies to all versions, only difference in branch names for sour
 - v1(for EF.Core 2): `version1` / `release.1`
 - v3(for EF.Core 3): `version3` / `release.3`
 - v5(for EF.Core 5): `master` / `release`
+- v5(for EF.Core 6): `version6` / `release.6`
 
 1. Check and update if needed release version in `azure-pipelines.yml` : `assemblyVersion` and `nugetVersion` variables
 1. Check and update of needed `linq2db.EntityFrameworkCore.nuspec` dependencies versions
